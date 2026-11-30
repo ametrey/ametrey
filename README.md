@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @ametrey.
 - 👀 I’m interested in learning new coding skills.
 - 🌱 I'm a QA and Developer.
-- 📫 How to reach me https://www.linkedin.com/in/ayelen-marcela-etcheverry-rey-22aa03202/
+- 📫 How to reach me [LinkedIn](https://www.linkedin.com/in/aetch/)
 
 <!---
 ametrey/ametrey is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
